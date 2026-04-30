@@ -112,15 +112,11 @@ In a workflow, selection logic is hard-coded (e.g., always pick the longest, or 
 sdr-project/
 ├── README.md
 ├── requirements.txt
-├── .env.example
-├── .gitignore
 ├── assets/
 │   ├── app_1_workflow.png
 │   └── app_2_workflow.png
-├── app1/
-│   └── app.py
-└── app2/
-    └── app.py
+├── app1.py
+└── app2.py
 ```
 
 ---
